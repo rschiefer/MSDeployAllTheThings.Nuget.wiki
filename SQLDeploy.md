@@ -23,3 +23,7 @@ This seems odd to use a Class Library Project to deploy a SQL database.  We woul
 * SQL Server Data Tools
 
 The version of each will depend on the versions you use on your local development machine.
+
+### SQL Server Requirements for DacPac ###
+
+http://www.iis.net/learn/publish/using-web-deploy/dbdacfx-provider-for-incremental-database-publishing
