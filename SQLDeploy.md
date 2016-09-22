@@ -15,3 +15,11 @@ As of SQLDeploy package version 2.3, the Nuget package defaults to using DacPacs
 ### Class Library Project ###
 
 This seems odd to use a Class Library Project to deploy a SQL database.  We would prefer to use the Database Project itself but the problem is Nuget doesn't allow you to add a package to a Database project.  Not sure why.  So, you need another project, it doesn't matter what kind, that will kickoff MSBuild and support Nuget packages.
+
+### Build Agent Requirements ###
+
+* MSDeploy/WebDeploy
+* Visual Studio 
+* SQL Server Data Tools
+
+The version of each will depend on the versions you use on your local development machine.
