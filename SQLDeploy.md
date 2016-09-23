@@ -24,6 +24,17 @@ This seems odd to use a Class Library Project to deploy a SQL database.  We woul
 
 The version of each will depend on the versions you use on your local development machine.
 
+There have also been reports of the following error with VS2015:
+
+> MSDEPLOY : error Code: ERROR_SCRIPTDOM_NEEDED_FOR_SQL_PROVIDER [D:\Builds\31\EP\Development.Mozaic_Robb\src\Mozaic\Mozaic Sites\DatabaseDeployment\DatabaseDeployment.csproj]
+>   More Information: The SQL provider cannot run because of a missing dependency. Please make sure that Microsoft SQL Server Transact-SQL ScriptDom is installed.  Learn more at: http://go.microsoft.com/fwlink/?LinkId=221672#ERROR_SCRIPTDOM_NEEDED_FOR_SQL_PROVIDER.
+
+Apparently one of the SQL dlls isn't properly installed in the GAC.  You can resolve this by manually installed the dll:
+
+`"C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.6.2 Tools\gacutil" /i "C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\Extensions\Microsoft\SQLDB\DAC\130\Microsoft.SqlServer.TransactSql.ScriptDom.dll"`
+
+https://github.com/appveyor/ci/issues/977
+
 ### SQL Server Requirements for DacPac ###
 
 http://www.iis.net/learn/publish/using-web-deploy/dbdacfx-provider-for-incremental-database-publishing
