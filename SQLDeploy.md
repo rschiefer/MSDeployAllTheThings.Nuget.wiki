@@ -16,6 +16,14 @@ As of SQLDeploy package version 2.3, the Nuget package defaults to using DacPacs
 
 This seems odd to use a Class Library Project to deploy a SQL database.  We would prefer to use the Database Project itself but the problem is Nuget doesn't allow you to add a package to a Database project.  Not sure why.  So, you need another project, it doesn't matter what kind, that will kickoff MSBuild and support Nuget packages.
 
+### Parameterization/Deployment Targets ###
+
+For SQLDeploy we use WebDeploy Parameterization to define the target database servers you wish to deploy to.  The SQLDeploy Nuget package automatically adds a parameters.xml and setParameters.local.xml for you.  All you need to do is update the value for the MyDb-ConnectionString parameter in the setParameters.local.xml file to the SQL database connection string of the SQL server you wish to deploy to.
+
+For more details about Parameterization with Database Projects checkout the following blog post - 
+
+http://www.dotnetcatch.com/2016/02/10/deploying-a-database-project-with-msdeploy/
+
 ### Build Agent Requirements ###
 
 * MSDeploy/WebDeploy
