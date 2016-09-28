@@ -1,6 +1,4 @@
-## WebDeploy 
-
-WebDeploy adds a few additional features to WebDeploy.  Most notably the ability to use pre/post sync commands in your MSDeploy package.  
+WebDeployPlus adds a few additional features to WebDeploy.  Most notably the ability to use pre/post sync commands in your MSDeploy package.  
 
 ## Basic Setup ##
 
