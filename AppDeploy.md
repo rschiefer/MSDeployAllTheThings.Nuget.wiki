@@ -19,6 +19,7 @@ You can optional customize several aspects of the deployment if needed:
 
 * Set the **DestinationFilePath** MSBuild property to override the folder path on the target server.  By default the path will be “d$\Program Files\EBSCO\$(AppTypeFolder)\$(AppName)”.
 * Set the **WaitInterval** MSBuild property to override the pre/postSync batch file timeout.  The default is 1000 milliseconds.
+* Set the **FileOnlyDeployment** MSBuild property to disable pre/post batch scripts and the requirement of WebDeploy being installed on the target server.
 * Set the **FilesToPackage** MSBuild ItemGroup to filter down the files you want deployed from the entire project output.
 * Set the **BatchCommandVariables** MSBuild property to add custom variables to the pre/postSync batch files.  This is commonly used to set environment specific values needed in the batch files.  
 
