@@ -24,6 +24,17 @@ For more details about Parameterization with Database Projects checkout the foll
 
 http://www.dotnetcatch.com/2016/02/10/deploying-a-database-project-with-msdeploy/
 
+### DacPac Options
+
+You can optionally add DacPac deployment options in the *.spp.targets file by adding a <DacPacOption> node to the DbDeployments node.  For example,
+
+>       ...
+>         <UseTransaction>true</UseTransaction>
+>         <DacPacOptions>DropPermissionsNotInSource='false';IgnoreFilegroupPlacement='true'</DacPacOptions>
+>       </DbDeployments>
+>       ...
+
+
 ### Build Agent Requirements ###
 
 * MSDeploy/WebDeploy
