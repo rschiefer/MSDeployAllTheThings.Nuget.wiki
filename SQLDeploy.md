@@ -43,7 +43,15 @@ You can optionally add DacPac deployment options in the *.spp.targets file by ad
 
 The version of each will depend on the versions you use on your local development machine.
 
-There have also been reports of the following error with VS2015:
+### Common Errors
+
+#### MSB4175: The task factory "CodeTaskFactory" could not be loaded
+
+Update your MSDeployAllTheThings.PublishingPipeline package version.
+
+#### ERROR_SCRIPTDOM_NEEDED_FOR_SQL_PROVIDER
+
+There have been reports of the following error with VS2015:
 
 > MSDEPLOY : error Code: ERROR_SCRIPTDOM_NEEDED_FOR_SQL_PROVIDER [D:\Builds\31\EP\Development.Mozaic_Robb\src\Mozaic\Mozaic Sites\DatabaseDeployment\DatabaseDeployment.csproj]
 >   More Information: The SQL provider cannot run because of a missing dependency. Please make sure that Microsoft SQL Server Transact-SQL ScriptDom is installed.  Learn more at: http://go.microsoft.com/fwlink/?LinkId=221672#ERROR_SCRIPTDOM_NEEDED_FOR_SQL_PROVIDER.
